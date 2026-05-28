@@ -1,0 +1,8 @@
+Regular Expressions:- 
+    Regular Expressions (regex) are sequences of characters that
+    form search patterns. They are primarily used for string
+    matching and manipulation. In Python, the re module provides
+    support for working with regular expressions, which can help
+    you search, match, replace, and split strings based on patterns.
+
+    
